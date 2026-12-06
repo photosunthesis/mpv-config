@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────────────────────
+# HDR
+# ─────────────────────────────────────────────────────────────
+gpu-api=vulkan
+gpu-context=waylandvk
+vo=gpu-next
+target-colorspace-hint=no
+
+# ─────────────────────────────────────────────────────────────
+# Subtitle Styling — Netflix Sans + Shadow, No Outline
+# ─────────────────────────────────────────────────────────────
+
+# Font
+sub-font=Netflix Sans Medium
+sub-bold=no
+sub-font-size=22
+
+# Text color — pure white, fully opaque
+sub-color="#FFFFFFFF"
+
+# No border/outline
+sub-border-size=0
+
+# Shadow — soft drop shadow
+sub-shadow-offset=1.6
+sub-shadow-color="#66000000"
+
+# Positioning — slightly above bottom of video
+sub-use-margins=no
+sub-pos=102
+
+# ─────────────────────────────────────────────────────────────
+# Sync — monitor runs at 240 Hz (hypr/monitors.lua), an integer multiple of
+# 24/30/60 fps, so display-resample holds each frame for a fixed vsync count.
+# ─────────────────────────────────────────────────────────────
+video-sync=display-resample
